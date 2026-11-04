@@ -5,6 +5,7 @@ import mukundImg from "../assets/mukund.webp";
 import tutoracImg from "../assets/tutorac.webp";
 import partspracticeImg from "../assets/partspractice.webp";
 import modenxImg from "../assets/modenx.webp";
+import elvalorImg from "../assets/elvalor.png";
 
 const projects = [
   {
@@ -23,6 +24,38 @@ const projects = [
     github: "#",
     demo: "https://app.collegeease.com/",
   },
+   {
+    title: "Elvalor",
+    image: elvalorImg,
+    description:
+      "The website was developed using WordPress to establish a strong online presence, communicate the organization's mission, and help visitors easily explore its programs, services, and locations.",
+    tags: ["HTML5", "CSS3", "JavaScript","WordPress", "AOS"],
+    category: "Wordpress  ",
+    color: "from-gray-700 to-gray-500",
+    icon: (
+      <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+      </svg>
+    ),
+    github: "#",
+    demo: "https://elvalor.org/",
+  },
+   {
+    title: "Tutorac Academy",
+    image: tutoracImg,
+    description:
+      "Built Tutor Academy, a scalable e-learning platform delivering structured, video-based education with integrated assessments and secure monetization.",
+    tags: ["HTML5", "CSS3","Node.js", "Angular"],
+    category: "Angular",
+    color: "from-gray-800 to-gray-700",
+    icon: (
+      <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+      </svg>
+    ),
+    github: "#",
+    demo: "https://tutorac.com//",
+  },
   {
     title: "Mukund",
     image: mukundImg,
@@ -39,22 +72,7 @@ const projects = [
     github: "#",
     demo: "https://www.mukandsumi.com/",
   },
-  {
-    title: "Tutorac Academy",
-    image: tutoracImg,
-    description:
-      "Built Tutor Academy, a scalable e-learning platform delivering structured, video-based education with integrated assessments and secure monetization.",
-    tags: ["HTML5", "CSS3","Node.js", "Angular"],
-    category: "Angular",
-    color: "from-gray-800 to-gray-700",
-    icon: (
-      <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
-      </svg>
-    ),
-    github: "#",
-    demo: "https://tutorac.com//",
-  },
+ 
   {
     title: "AI-Powered Psychological Practice & Training Platform",
     image: partspracticeImg,
@@ -87,6 +105,7 @@ const projects = [
     github: "#",
     demo: "https://techuz.info/ModenX/",
   },
+ 
 ];
 
 function ProjectCard({ project, index }) {
